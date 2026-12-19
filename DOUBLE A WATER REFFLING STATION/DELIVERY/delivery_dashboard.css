@@ -1,0 +1,223 @@
+.dash #dd-map-section {
+    width: min(100%, 1800px);
+    max-width: 1800px;
+}
+
+.dash #map {
+    width: 100%;
+    height: min(84vh, 1000px);
+    min-height: 600px;
+    border-radius: 12px;
+}
+
+.dash .dd-barangay-banner {
+
+    background:
+linear-gradient(135deg, #0077b6, #00aaff);
+
+    color: #ffffff;
+
+    font-weight: 700;
+
+    font-size: 0.9rem;
+
+    padding: 9px 14px;
+
+    border-radius:
+14px;
+
+    box-shadow: 0 6px
+16px rgba(0, 119, 182, 0.16);
+
+}
+
+ 
+
+.dash .dd-barangay-count {
+
+    background:
+#ffffff;
+
+    color: #0077b6;
+
+    font-size:
+0.75rem;
+
+    font-weight: 700;
+
+    padding: 3px 10px;
+
+    border-radius:
+999px;
+
+}
+
+ 
+
+.dash .dd-order-id {
+
+    font-size:
+0.75rem;
+
+    font-weight: 700;
+
+    color: #0077b6;
+
+    letter-spacing:
+0.3px;
+
+}
+
+ 
+
+.dash .dd-location-box {
+
+    background:
+#e8f6ff;
+
+    border-left: 3px
+solid #00aaff;
+
+    border-radius:
+10px;
+
+    padding: 8px 10px;
+
+    font-size:
+0.83rem;
+
+    color: #1f2933;
+
+}
+
+ 
+
+.dash .dd-items-box {
+
+    background:
+#f8fafc;
+
+    border: 1px solid
+#e3e8ee;
+
+    border-radius:
+10px;
+
+    padding: 8px 10px;
+
+}
+
+ 
+
+.dash .dd-status-badge {
+
+    display:
+inline-block;
+
+    font-size:
+0.74rem;
+
+    font-weight: 700;
+
+    padding: 3px 10px;
+
+    border-radius:
+8px;
+
+}
+
+ 
+
+.dash .dd-badge-pending {
+
+    background:
+#fff3e8;
+
+    color: #d9622b;
+
+    border: 1px solid
+#f5c9a3;
+
+}
+
+ 
+
+.dash .dd-badge-out {
+
+    background:
+#e8f6ff;
+
+    color: #0077b6;
+
+    border: 1px solid
+#9ad8ff;
+
+}
+
+ 
+
+.dash .dd-badge-delivered {
+
+    background:
+#eafaf0;
+
+    color: #2f9e5b;
+
+    border: 1px solid
+#a8e0bd;
+
+}
+
+ 
+
+.dash .dd-pay-badge {
+
+    display:
+inline-block;
+
+    font-size:
+0.74rem;
+
+    font-weight: 700;
+
+    padding: 2px 9px;
+
+    border-radius:
+6px;
+
+}
+
+ 
+
+.dash .dd-pay-badge.is-paid {
+
+    background:
+#eafaf0;
+
+    color: #2f9e5b;
+
+    border: 1px solid
+#a8e0bd;
+
+}
+
+ 
+
+.dash .dd-pay-badge.is-unpaid {
+
+    background:
+#fdecec;
+
+    color: #c92a2a;
+
+    border: 1px solid
+#f5b5b5;
+
+}
+
+@media (max-width: 600px) {
+    .dash #map {
+        height: min(72vh, 760px);
+        min-height: 480px;
+    }
+}
