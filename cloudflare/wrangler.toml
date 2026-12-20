@@ -1,0 +1,5 @@
+name = "double-a-water-station"
+main = "src/index.js"
+compatibility_date = "2025-11-17"
+compatibility_flags = ["nodejs_compat"]
+assets = { directory = "./public", binding = "ASSETS" }

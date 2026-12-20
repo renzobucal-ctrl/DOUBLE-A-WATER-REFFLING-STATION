@@ -1,0 +1,16 @@
+{
+  "name": "double-a-water-cloudflare",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "deploy": "wrangler deploy",
+    "dev": "wrangler dev"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "mysql2": "^3.16.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.176.0"
+  }
+}
